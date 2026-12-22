@@ -1,0 +1,121 @@
+# Nam Thien Corp – Git only tracks custom project source.
+# Currently allowed: wp-content/themes/flatsome-child/
+# Do not commit WordPress core, third-party code, uploads, secrets, or backups.
+
+# -----------------------------------------------------------------------------
+# WordPress core and root config
+# -----------------------------------------------------------------------------
+/wp-admin/
+/wp-includes/
+/index.php
+/license.txt
+/readme.html
+/wp-*.php
+/xmlrpc.php
+/wp-config.php
+/wp-config-sample.php
+/.htaccess
+/.htaccess.*
+/local-config.php
+
+# -----------------------------------------------------------------------------
+# wp-content: ignore everything except the custom child theme
+# -----------------------------------------------------------------------------
+/wp-content/*
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/flatsome-child/
+!/wp-content/themes/flatsome-child/**
+
+# Explicit third-party / generated wp-content paths
+/wp-content/uploads/
+/wp-content/plugins/
+/wp-content/themes/flatsome/
+/wp-content/themes/ipsum/
+/wp-content/mu-plugins/
+/wp-content/languages/
+/wp-content/fonts/
+/wp-content/maintenance/
+/wp-content/upgrade/
+/wp-content/upgrade-temp-backup/
+/wp-content/cache/
+/wp-content/blogs.dir/
+/wp-content/advanced-cache.php
+/wp-content/object-cache.php
+/wp-content/db.php
+/wp-content/debug.log
+
+# -----------------------------------------------------------------------------
+# Secrets, credentials, keys, tokens
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+auth.json
+credentials.json
+*-credentials.json
+*secret*
+*token*
+wp-config.php
+wp-config-*.php
+
+# -----------------------------------------------------------------------------
+# Backups and database dumps
+# -----------------------------------------------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.sql
+*.sql.gz
+*.sql.zip
+*.wpress
+*.bak
+*.backup
+*.old
+
+# -----------------------------------------------------------------------------
+# Cache, logs, temp, upgrade leftovers
+# -----------------------------------------------------------------------------
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+cache/
+logs/
+tmp/
+temp/
+upgrade/
+upgrade-temp-backup/
+
+# -----------------------------------------------------------------------------
+# OS and IDE files
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+.classpath
+*.code-workspace
+.cursor/
